@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "a5cgcYQ0/fY=",
+  "success": true,
+  "projectFilePath": "D:\\Mohamed\\My Skills\\BackEnd .net\\BackEnd-.Net\\01 - Tech\\Tasks\\Task2 ConsoleApp\\BookStoreConsole\\BookStoreConsole\\BookStoreConsole.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\w\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.25\\microsoft.windowsdesktop.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\w\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.25\\microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\w\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.25\\microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\w\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.25\\microsoft.netcore.app.host.win-x64.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}

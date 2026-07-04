@@ -1,0 +1,14 @@
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\bin\Debug\net8.0\BookStoreConsole.exe
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\bin\Debug\net8.0\BookStoreConsole.deps.json
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\bin\Debug\net8.0\BookStoreConsole.runtimeconfig.json
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\bin\Debug\net8.0\BookStoreConsole.dll
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\bin\Debug\net8.0\BookStoreConsole.pdb
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\obj\Debug\net8.0\BookStoreConsole.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\obj\Debug\net8.0\BookStoreConsole.AssemblyInfoInputs.cache
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\obj\Debug\net8.0\BookStoreConsole.AssemblyInfo.cs
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\obj\Debug\net8.0\BookStoreConsole.csproj.CoreCompileInputs.cache
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\obj\Debug\net8.0\BookStoreConsole.dll
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\obj\Debug\net8.0\refint\BookStoreConsole.dll
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\obj\Debug\net8.0\BookStoreConsole.pdb
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\obj\Debug\net8.0\BookStoreConsole.genruntimeconfig.cache
+D:\Mohamed\My Skills\BackEnd .net\BackEnd-.Net\01 - Tech\Tasks\Task2 ConsoleApp\BookStoreConsole\BookStoreConsole\obj\Debug\net8.0\ref\BookStoreConsole.dll
